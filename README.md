@@ -11,8 +11,7 @@ Senior finance professional pivoting into data-driven development, automation, a
 * **Core Analytics:** Advanced Excel, Power BI, Power Query
 * **Languages & Databases:** Python, SQL
 * **Environment & Workflow:** Linux, Git, Version Control
-* **Current Focus:** Web technologies and AI-assisted development (Windsurf IDE)
-
+* **Current Focus:** Web technologies and AI-assisted development
 ---
 
 ### 🚀 What I'm Working On
